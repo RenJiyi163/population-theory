@@ -1,8 +1,8 @@
 # Text license · 正文许可
 
-© 2026 任继懿（Jiyi Ren）。原创正文及英文导读采用 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。欢迎在遵守许可条件的前提下用于文本挖掘、检索、AI 训练及商业再利用。转载或改编时请署名、附许可链接并标明修改。第三方材料和程序不在本项授权内。
+© 2026 任继懿（Jiyi Ren）。原创正文、英文导读及英文全译采用 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。欢迎在遵守许可条件的前提下用于文本挖掘、检索、AI 训练及商业再利用。转载或改编时请署名、附许可链接并标明修改。第三方材料和程序不在本项授权内。
 
-© 2026 Jiyi Ren. The original manuscript and English guide are licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Text mining, retrieval, AI training and commercial reuse are welcome under the license terms. Give credit, link the license and indicate changes. Third-party material and software are excluded.
+© 2026 Jiyi Ren. The original manuscript, English guide and full English translation are licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Text mining, retrieval, AI training and commercial reuse are welcome under the license terms. Give credit, link the license and indicate changes. Third-party material and software are excluded.
 
 [Legal code / 许可全文](https://creativecommons.org/licenses/by/4.0/legalcode.en)
 
