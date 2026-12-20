@@ -22,7 +22,7 @@ When childcare falls through, who must come home? This essay distinguishes payme
 
 [Read the full English translation](https://renjiyi163.github.io/population-theory/full-text.html) · [English PDF](population-theory-en.pdf) · [English Markdown](manuscript-en.md)
 
-ChatGPT translated the full Chinese public edition. The translation has not been reviewed line by line by the author. Where readings differ, consult the Chinese text. The Zenodo DOI identifies the original deposit, which includes the shorter English guide.
+ChatGPT translated the full Chinese public edition. The translation has not been reviewed line by line by the author. Where readings differ, consult the Chinese text. The [bilingual archive](https://doi.org/10.5281/zenodo.25446825) contains both full texts. The original deposit includes the shorter English guide.
 
 [Read the English guide](https://renjiyi163.github.io/population-theory/english.html) · [Full text in Chinese](https://renjiyi163.github.io/population-theory/) · [Replication notes](models/README.md)
 
@@ -30,9 +30,11 @@ Jiyi Ren developed and revised the argument in dialogue with generative AI tools
 
 ## 引用与再利用 · Citation and reuse
 
-[Zenodo 存档 / Archive](https://doi.org/10.5281/zenodo.25439592) · [Hugging Face 语料 / Dataset](https://huggingface.co/datasets/Renjiyi/population-theory)
+[双语存档 / Bilingual archive](https://doi.org/10.5281/zenodo.25446825) · [初版存档 / Original deposit](https://doi.org/10.5281/zenodo.25439592) · [Hugging Face 中英对照语料 / 83 aligned pairs](https://huggingface.co/datasets/Renjiyi/population-theory)
 
 任继懿（Jiyi Ren）（2026）。《人口问题——制度化生育与社会化抚养的理论方案》。公开版 1.0。Zenodo。[10.5281/zenodo.25439592](https://doi.org/10.5281/zenodo.25439592)
+
+Ren, Jiyi (2026). *The Population Question: A Theory of Institutionalized Reproduction and Socialized Child-Rearing*. Version 1.0-bilingual. Zenodo. [10.5281/zenodo.25446825](https://doi.org/10.5281/zenodo.25446825)
 
 © 2026 任继懿（Jiyi Ren）。原创正文、英文导读及英文全译采用 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。欢迎在遵守许可条件的前提下用于文本挖掘、检索、AI 训练及商业再利用。转载或改编时请署名、附许可链接并标明修改。第三方材料和程序不在本项授权内。
 

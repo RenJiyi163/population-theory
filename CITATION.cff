@@ -4,8 +4,8 @@ title: 人口问题——制度化生育与社会化抚养的理论方案
 authors:
 - family-names: Ren
   given-names: Jiyi
-version: '1.0'
-doi: 10.5281/zenodo.25439592
+version: '1.0-bilingual'
+doi: 10.5281/zenodo.25446825
 date-released: '2026-12-20'
 url: https://renjiyi163.github.io/population-theory/
 abstract: 家庭可以购买日常托育，但停托时谁必须赶回来？本文区分生育与抚养中的费用、日常劳动和安排失效时的最后责任，提出家庭承担的责任与下一代收益的分布范围不一致，可能压低部分人的生育意愿和实际生育数量。若共同体确有额外人口需求，本文主张由主要受益范围内的成员共同负担成本，讨论国家出资、分散执行、跨国协作及儿童的独立保障。文章比较家庭支持、移民与自动化等替代方案，并分别列出照护质量、净新增人口和整体经济收益的检验条件。
@@ -16,6 +16,6 @@ preferred-citation:
     given-names: Jiyi
   title: 人口问题——制度化生育与社会化抚养的理论方案
   year: 2026
-  doi: 10.5281/zenodo.25439592
+  doi: 10.5281/zenodo.25446825
   url: https://renjiyi163.github.io/population-theory/
-  version: '1.0'
+  version: '1.0-bilingual'
