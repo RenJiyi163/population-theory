@@ -1,0 +1,70 @@
+*{box-sizing:border-box}
+:root{--ink:#172f36;--green:#126359;--red:#ab4b2b;--paper:#faf9f4;--rule:#d2dcd6}
+body{margin:0;color:var(--ink);background:var(--paper);font-family:"Noto Serif SC","Songti SC",STSong,serif;line-height:1.96;font-size:18px}
+a{color:var(--green);text-decoration-thickness:1px;text-underline-offset:.22em;overflow-wrap:anywhere}
+a:hover{color:var(--red)}
+nav,aside,.meta,.over,.action,h3,table,footer{font-family:Arial,"Noto Sans SC","Microsoft YaHei",sans-serif}
+nav,.wrap{max-width:1240px;margin:auto;padding:0 4%}
+nav{display:flex;align-items:center;gap:22px;padding-block:20px;border-bottom:1px solid var(--rule);font-size:14px}
+nav a,aside a,.action a{text-decoration:none}
+nav a:first-child{margin-right:auto;letter-spacing:.1em;font-weight:bold}
+.wrap{display:grid;grid-template-columns:214px minmax(0,805px);gap:6%;justify-content:center}
+aside{position:sticky;top:0;height:max-content;max-height:100vh;overflow:auto;padding:44px 0 24px;font-size:14px;line-height:1.55}
+aside a{display:block;padding:.38em .5em;color:#455c60;border-left:2px solid var(--rule)}
+aside a:hover,aside a.current{background:#e8eee8;color:var(--green);border-color:var(--green)}
+aside b{display:block;font-size:12px;letter-spacing:.16em;margin-bottom:12px;color:var(--red)}
+main{min-width:0;padding:52px 0 80px}
+header{padding-bottom:26px}
+.over,.meta{font-size:14px;color:var(--green);letter-spacing:.06em}
+.over{font-weight:bold;color:var(--red);letter-spacing:.17em}
+h1{font-size:clamp(44px,6vw,76px);line-height:1.2;margin:.26em 0 .2em;letter-spacing:.06em}
+.sub{font-weight:600;font-size:clamp(21px,3vw,31px);line-height:1.6;margin:0 0 .7em}
+.action{font-size:15px;display:flex;flex-wrap:wrap;gap:8px 22px;margin-top:20px}
+.action a{border-bottom:1px solid #88afa3}
+h2,h3{scroll-margin:22px;break-after:avoid}
+h2{font-size:1.72em;line-height:1.45;color:var(--green);margin:2.8em 0 .8em;padding-top:.9em;border-top:1px solid #aac0b9}
+h2:first-of-type{margin-top:.2em}
+h3{font-size:1.15em;line-height:1.55;margin:2.1em 0 .7em}
+p{margin:0 0 1em;orphans:2;widows:2}
+strong{font-weight:700}
+blockquote{margin:1.4em 0;background:#e8eee8;border-left:3px solid var(--green);padding:1em 1.2em;font-size:.95em;overflow-wrap:anywhere}
+blockquote p:last-child{margin:0}
+table{border-collapse:collapse;width:100%;font-size:.82em;line-height:1.6;font-variant-numeric:tabular-nums}
+th,td{padding:.6em .65em;border-bottom:1px solid var(--rule);vertical-align:top}
+th{background:#e4ede7;text-align:left}
+tr{break-inside:avoid}
+.scroll{overflow-x:auto;margin:1em 0 1.6em}
+.wide{min-width:660px;font-size:.76em}
+li{margin-bottom:.45em}
+footer{border-top:1px solid var(--rule);margin-top:32px;padding-top:18px;font-size:14px}
+:lang(en) body{font-family:Georgia,serif;line-height:1.78;font-size:20px}
+:lang(en) h1{font-size:clamp(38px,5vw,60px);letter-spacing:-.02em}
+.print{display:none}
+@media screen and (max-width:960px){.wrap{display:block;max-width:795px}aside{display:none}nav{gap:14px;font-size:13px}main{padding-top:32px}body{font-size:17px}.wrap{padding:0 5%}h2{font-size:1.55em}nav a:first-child{letter-spacing:0}}
+@media print{
+@page{size:A4;margin:20mm 19mm 21mm}
+@page:first{margin:24mm 22mm}
+nav,aside,footer,.action{display:none}
+body{font-size:10.7pt;color:#152a31;line-height:1.68;background:white}
+.wrap,main{display:block;margin:0;padding:0;max-width:none}
+.print{display:block}
+header{break-after:page;padding:7mm 0 0;border-top:3px solid var(--green)}
+h1{font-size:46pt;margin:7mm 0 3mm}.sub{font-size:19pt}
+.abs{font-size:10.5pt;margin-top:9mm;line-height:1.75}
+.abs div{font:600 12pt Georgia;margin:7mm 0 3mm;line-height:1.3}
+.abs p[lang]{font:11pt/1.5 Georgia}
+.abs small{font-size:9pt}
+h2{break-before:page;margin:0 0 5mm;border-top:2px solid var(--green);padding-top:5mm;font-size:19pt}
+h2:first-of-type{break-before:auto}
+h3{margin:5mm 0 2.5mm;font-size:13pt}
+#contents{break-before:page;font-size:18pt;margin-top:0}
+#contents+.scroll table{font-size:10pt}
+p,li{margin-bottom:2.4mm}
+.scroll{overflow:visible;margin:3mm 0}
+.wide,table{min-width:0;font-size:8.6pt}
+.wide{font-size:7.9pt}
+td,th{padding:1.6mm 1.3mm}
+thead{display:table-header-group}
+a{text-decoration:none}
+blockquote{margin:3mm 0;padding:2mm 3mm;break-inside:avoid}
+}@media print{#ch5 ~ p:has(~ #ch6),#ch5 ~ ol:has(~ #ch6){line-height:1.56;margin-bottom:1.6mm}#ch5 ~ h3:has(~ #ch6){margin:3mm 0 2mm}#ch5 ~ ol:has(~ #ch6) li{margin-bottom:1mm}}
