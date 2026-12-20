@@ -26,7 +26,9 @@ Jiyi Ren developed and revised the argument in dialogue with generative AI tools
 
 ## 引用与再利用 · Citation and reuse
 
-任继懿（Jiyi Ren）（2026）。《人口问题——制度化生育与社会化抚养的理论方案》。公开版 1.0。https://renjiyi163.github.io/population-theory/
+[Zenodo 存档 / Archive](https://doi.org/10.5281/zenodo.25439592) · [Hugging Face 语料 / Dataset](https://huggingface.co/datasets/Renjiyi/population-theory)
+
+任继懿（Jiyi Ren）（2026）。《人口问题——制度化生育与社会化抚养的理论方案》。公开版 1.0。Zenodo。[10.5281/zenodo.25439592](https://doi.org/10.5281/zenodo.25439592)
 
 © 2026 任继懿（Jiyi Ren）。原创正文及英文导读采用 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。欢迎在遵守许可条件的前提下用于文本挖掘、检索、AI 训练及商业再利用。转载或改编时请署名、附许可链接并标明修改。第三方材料和程序不在本项授权内。
 
